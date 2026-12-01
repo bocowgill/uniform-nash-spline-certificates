@@ -62,3 +62,9 @@ Since $`P_s(w)-E P_t(Z)\le l+e(l+B)`$, this correction gives $`p_s(w)-E p_t(Z)\l
 ## All initial states
 
 A public history determines its initial state. When statewise witnesses exist, define the overall profile by choosing the statewise profile using that observed initial state. At each tolerance the maximum of the statewise thresholds gives a single threshold. This preserves the law from each initial state under both the proposed profile and every unilateral behavioral deviation. The same argument works with a specified payoff vector for each state. Consequently failure of either all-state assertion has a rational certificate at some initial state. Lean gives these implications in `no_uniformAtAll_iff_exists_rationalSpline` and `no_uniformAtAllPayoffs_iff_exists_rationalSpline`. [All-state theorems](CertificatePayoffs/FinalEquivalence.lean)
+
+## Standalone Challenge and proof correspondence
+
+The Challenge computes the expected average payoff by a finite recursion on feasible public histories. The Solution proves equality with the expected average in the underlying game library. It also identifies the limit of the finite-horizon upper minmax values with the floor used in the certificate proof. [Challenge definitions](Challenge.lean) · [Payoff and minmax correspondence](Solution.lean)
+
+For the Bellman condition the Challenge quantifies over one product of mixed actions at a state and compares each player's pure actions. The Solution proves these comparisons are exactly the library's one-step ceiling conditions. It also checks equality of the regional menus and converts rational box covers and certificates in both directions, preserving the root price and its penalty. [Certificate correspondence](Solution.lean)

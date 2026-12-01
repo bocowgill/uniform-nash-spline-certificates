@@ -43,7 +43,7 @@ lake exe cache get
 lake --wfail build Solution Challenge
 ```
 
-The Comparator configuration selects both equivalences. Challenge states them and Solution supplies their proofs. Lean 4.35.0 reports only `propext`, `Classical.choice`, and `Quot.sound` as transitive axioms for either proof. [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Comparator configuration](comparator.json) · [Formalization metadata](formalization.yaml)
+The Mathlib-only Challenge defines the public-history game, the finite-horizon upper minmax limit, and the rational spline certificate. The Solution proves that these definitions agree with the corresponding objects in the proof library. The Comparator configuration selects both payoff equivalences. Lean 4.35.0 reports only `propext`, `Classical.choice`, and `Quot.sound` as transitive axioms for either proof. [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Comparator configuration](comparator.json) · [Formalization metadata](formalization.yaml)
 
 The imported Formal Conjectures definitions and the Sturm–Tarski backport retain their Apache-2.0 notices. [Formal Conjectures source](https://github.com/google-deepmind/formal-conjectures/commit/326cddb8eee07ae19c82d4adee81af8288eac55b) · [Imported license](FormalConjecturesForMathlib/LICENSE) · [Sturm–Tarski provenance](SturmTarskiBackport/README.md)
 

@@ -51,10 +51,12 @@ automation:
       tool_setup: "OpenAI Codex helped formalize the result in Lean."
 fidelity:
   divergences: >-
-    The formalized representation uses finite rational box covers. The price
-    functions agree with rational polynomial evaluations on the intersections
-    of the listed boxes with the common payoff box. The specified-payoff
-    penalty uses the sup metric on the finite payoff vector.
+    The Mathlib-only Challenge computes expected averages by finite recursion
+    on feasible public histories and specifies the upper minmax by the limit
+    of finite-horizon values. The Solution proves the corresponding payoff
+    and minmax equalities and converts the regional and rational spline
+    certificate definitions in both directions. The specified-payoff penalty
+    uses the sup metric on the finite payoff vector.
 review:
   status: "unchecked"
-  notes: "The Solution proof closures passed local Lean verification."
+  notes: "The standalone Challenge and both Solution proofs passed local Lean verification. A local check matched their declaration headers and transitive local statement definitions."
