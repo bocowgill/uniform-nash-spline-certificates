@@ -9,6 +9,7 @@ project:
     failure to attain that payoff is equivalent to the same certificate
     with a distance-adjusted root margin.
   authors: ["Bo Cowgill"]
+  license: "Apache-2.0"
   responsible_maintainers: ["Bo Cowgill"]
 classification:
   arxiv: ["math.OC"]

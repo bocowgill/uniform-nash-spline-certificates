@@ -47,8 +47,10 @@ The Mathlib-only Challenge defines the public-history game, the finite-horizon u
 
 The imported Formal Conjectures definitions and the Sturm–Tarski backport retain their Apache-2.0 notices. [Formal Conjectures source](https://github.com/google-deepmind/formal-conjectures/commit/326cddb8eee07ae19c82d4adee81af8288eac55b) · [Imported license](FormalConjecturesForMathlib/LICENSE) · [Sturm–Tarski provenance](SturmTarskiBackport/README.md)
 
-This review copy reuses portions of the proof library for the deterministic-transition reduction at commit `e9a0f5e69cf0c16140c53b5ef0776ae6935b7f11`. The imported modules retain their Apache-2.0 license. The following imported modules were extended for this result. [Imported proof library license](DeterministicGame/LICENSE)
+This repository reuses portions of the proof library for the deterministic-transition reduction at commit `e9a0f5e69cf0c16140c53b5ef0776ae6935b7f11`. The imported modules retain their Apache-2.0 license. The following imported modules were extended for this result. [Imported proof library license](DeterministicGame/LICENSE)
 
 - [NominalTreeUniform](DeterministicGame/NominalTreeUniform.lean)
 - [RegionalCertificates](DeterministicGame/RegionalCertificates.lean)
 - [SmoothNominalPrice](DeterministicGame/SmoothNominalPrice.lean)
+
+The repository is released under Apache-2.0. [License](LICENSE)
