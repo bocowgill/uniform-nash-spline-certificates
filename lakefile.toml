@@ -1,0 +1,30 @@
+name = "uniform_nash_certificates"
+defaultTargets = ["Solution", "CertificatePayoffs"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "FormalConjecturesForMathlib"
+globs = ["FormalConjecturesForMathlib.+"]
+
+[[lean_lib]]
+name = "DeterministicGame"
+globs = ["DeterministicGame.+"]
+
+[[lean_lib]]
+name = "SturmTarskiBackport"
+globs = ["SturmTarskiBackport.+"]
+
+[[lean_lib]]
+name = "CertificatePayoffs"
+globs = ["CertificatePayoffs.+"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

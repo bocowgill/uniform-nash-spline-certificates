@@ -1,0 +1,60 @@
+version: "v0.4"
+project:
+  name: "Rational spline certificates for uniform Nash equilibrium payoffs in finite stochastic games"
+  description: >-
+    In a finite stochastic game with public monitoring and simultaneous moves,
+    failure of uniform Nash equilibrium payoff existence at a given initial
+    state is equivalent to a rational piecewise-polynomial Bellman certificate
+    with a strictly positive root margin. With a prescribed payoff vector,
+    failure to attain that payoff is equivalent to the same certificate
+    with a distance-adjusted root margin.
+  authors: ["Bo Cowgill"]
+  responsible_maintainers: ["Bo Cowgill"]
+classification:
+  arxiv: ["math.OC"]
+  msc2020: ["91A15"]
+sources:
+  - title: "Rational spline certificates for uniform Nash equilibrium payoffs in finite stochastic games"
+    type: "original-proof"
+    relationship: "other"
+    note: "Working paper forthcoming."
+  - title: "Uniform equilibrium payoffs in finite multiplayer stochastic games"
+    id: "https://github.com/google-deepmind/formal-conjectures/issues/7957"
+    type: "web discussion"
+    relationship: "background"
+  - title: "Robust Optimization in Stochastic Games"
+    authors: ["Abraham Neyman"]
+    id: "https://arxiv.org/abs/2611.01151v1"
+    type: "paper"
+    relationship: "background"
+status:
+  scope: >-
+    The two declarations cover failure of existence at a specified initial
+    state and failure to attain a prescribed payoff at that state. Both
+    certificates use rational polynomial pieces on a finite rational box cover.
+    Lean 4.35.0 checked both proofs and the corresponding all-initial-state
+    equivalences, with warnings treated as errors.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "UniformNashCertificates.no_uniformAt_iff_rationalSpline"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "UniformNashCertificates.no_uniformAtPayoff_iff_rationalSpline"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "OpenAI Codex helped formalize the result in Lean."
+fidelity:
+  divergences: >-
+    The formalized representation uses finite rational box covers. The price
+    functions agree with rational polynomial evaluations on the intersections
+    of the listed boxes with the common payoff box. The specified-payoff
+    penalty uses the sup metric on the finite payoff vector.
+review:
+  status: "unchecked"
+  notes: "The Solution proof closures passed local Lean verification."

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UniformNashCertificates.no_uniformAt_iff_rationalSpline",
+    "UniformNashCertificates.no_uniformAtPayoff_iff_rationalSpline"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}
