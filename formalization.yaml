@@ -28,6 +28,29 @@ sources:
     id: "https://arxiv.org/abs/2611.01151v1"
     type: "paper"
     relationship: "background"
+related_formalizations:
+  - id: "https://github.com/bocowgill/deterministic-game-reduction/tree/e9a0f5e69cf0c16140c53b5ef0776ae6935b7f11"
+    relationship: "builds-on"
+    note: >-
+      Reuses the Lean library for finite stochastic games, upper minmax values,
+      regional continuations, and finite stopping trees. Extends
+      NominalTreeUniform, RegionalCertificates, and SmoothNominalPrice for
+      the rational spline certificate equivalences and the specified-payoff version.
+  - id: "https://github.com/google-deepmind/formal-conjectures/tree/326cddb8eee07ae19c82d4adee81af8288eac55b"
+    relationship: "adapts"
+    note: >-
+      Reuses the stochastic game, public history, and expected-payoff definitions.
+      The standalone Challenge adapts the model to state both certificate equivalences.
+  - id: "https://github.com/TauCetiProject/TauCeti/tree/1c497c347f615b3087cb605f8cf743e591376105"
+    relationship: "adapts"
+    note: >-
+      Backports Tau Ceti's signed Sturm–Tarski theorem and its Lean dependencies
+      for the polynomial sign tests used by the proof library.
+  - id: "https://github.com/leanprover-community/mathlib4/tree/6b7abb3c7686292736be2955bd3eb9ebf63b456a"
+    relationship: "adapts"
+    note: >-
+      Backports the supporting Mathlib modules on Sturm sequences and list sign
+      variations in the local SturmTarskiBackport library.
 status:
   scope: >-
     The two declarations cover failure of existence at a specified initial
