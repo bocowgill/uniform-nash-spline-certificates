@@ -12,7 +12,7 @@ project:
   license: "Apache-2.0"
   responsible_maintainers: ["Bo Cowgill"]
 classification:
-  arxiv: ["math.OC"]
+  arxiv: ["econ.TH", "math.OC"]
   msc2020: ["91A15"]
 sources:
   - title: "Rational spline certificates for uniform Nash equilibrium payoffs in finite stochastic games"
@@ -82,5 +82,12 @@ fidelity:
     certificate definitions in both directions. The specified-payoff penalty
     uses the sup metric on the finite payoff vector.
 review:
-  status: "unchecked"
-  notes: "The standalone Challenge and both Solution proofs passed local Lean verification. A local check matched their declaration headers and transitive local statement definitions."
+  status: "author-reviewed"
+  reviewers: ["Bo Cowgill"]
+  notes: >-
+    Bo Cowgill reviewed the proof and formalized result as author.
+    The standalone Challenge and both Solution proofs passed local Lean
+    verification. A local check matched their declaration headers and
+    transitive local statement definitions, and the submitted declarations
+    passed Palomar's mechanical verification. No independent external
+    human review is documented.

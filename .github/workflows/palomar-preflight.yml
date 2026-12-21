@@ -8,11 +8,11 @@ permissions:
 
 jobs:
   palomar-preflight:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
-      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
       request_id: splinecert01
       mode: full
       execution_profile: palomar-standard-v1
